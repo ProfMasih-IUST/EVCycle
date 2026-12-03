@@ -1,0 +1,31 @@
+# This CITATION.cff file was generated with cffinit.
+# No archive DOI is asserted; cite the released GitHub source.
+cff-version: 1.2.0
+title: EVCycle
+message: >-
+  If you use EVCycle, please cite it using this
+  metadata file or the manuscript published in SoftwareX.
+type: software
+authors:
+  - name: Masih-Tehrani, Masoud
+    email: masih@iust.ac.ir
+    affiliation: School of Automotive Engineering, Iran University of Science and Technology
+version: 1.1.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/ProfMasih-IUST/EVCycle"
+url: "https://github.com/ProfMasih-IUST/EVCycle"
+abstract: >-
+  EVCycle converts an origin-destination request and routing-provider
+  metadata into a one-second speed, elevation, grade, and
+  cumulative-distance record for electric-vehicle simulation
+  input preparation. It includes a deterministic offline mock
+  router, OSRM and OpenRouteService adapters, descriptive metrics,
+  CSV/JSON export, and user-supplied Monte Carlo or Sobol-Jansen
+  uncertainty models.
+keywords:
+  - electric vehicle
+  - driving cycle
+  - routing
+  - road grade
+  - uncertainty quantification
