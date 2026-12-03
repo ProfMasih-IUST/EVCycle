@@ -18,3 +18,4 @@ This file records the checks applied to the released v7 (software version 1.1.0)
 - [ ] Create an annotated git tag `v1.1.0` on the exact released commit and record its full hash; never move or overwrite the tag.
 - [ ] Optionally attach a GitHub Release to the tag and archive the same source snapshot on Zenodo; verify archive title, authors, version, license, and file contents against the repository, then record the DOI in `CITATION.cff` and the manuscript code-metadata table.
 - [ ] Keep the manuscript's code-metadata table synchronized with any future release.
+- [ ] After the manuscript is submitted to Editorial Manager, avoid force-pushing `main` or moving the `v1.1.0` tag; the commit-pinned snapshot URL in the manuscript must keep resolving to the exact released source.
